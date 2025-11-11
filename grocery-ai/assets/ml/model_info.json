@@ -1,0 +1,29 @@
+{
+  "model_name": "base_expense_model.tflite",
+  "version": "1.0",
+  "type": "LSTM Expense Prediction",
+  "sequence_length": 3,
+  "input_shape": [
+    1,
+    3,
+    1
+  ],
+  "output_shape": [
+    1,
+    1
+  ],
+  "normalization": {
+    "min": 10700.0,
+    "max": 89400.0,
+    "scale": 1.2706480447377544e-05,
+    "data_range": 78700.0,
+    "model_type": "dense",
+    "input_shape": "flat"
+  },
+  "usage": {
+    "minimum_months": 3,
+    "recommended_months": 6,
+    "input_format": "Last 3 months spending in PKR",
+    "output_format": "Next month prediction in PKR"
+  }
+}

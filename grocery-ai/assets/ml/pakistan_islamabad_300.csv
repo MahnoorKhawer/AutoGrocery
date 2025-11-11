@@ -1,0 +1,301 @@
+id,item,unit,islamabad
+1,Basmati rice (mid),kg,245
+2,IRRI rice,kg,178
+3,Atta (wheat flour),kg,112
+4,Sugar (refined),kg,148
+5,Cooking oil (veg),liter,525
+6,Ghee (vanaspati),kg,730
+7,Milk (fresh) - Fresh,liter,230
+8,Yogurt (dahi),kg,205
+9,Paneer / local cheese,500g,460
+10,Eggs (large),dozen,325
+11,Chicken whole,kg,450
+12,Chicken (breast boneless),kg,1020
+13,Mutton (local),kg,1400
+14,Beef (local),kg,920
+15,Onion,kg,130
+16,Potato,kg,80
+17,Tomato,kg,155
+18,Carrot,kg,125
+19,Cucumber,kg,95
+20,Capsicum (bell pepper),kg,230
+21,Spinach / greens,bunch,50
+22,Coriander (dhaniya),bunch,32
+23,Mint (pudina),bunch,32
+24,Garlic,kg,440
+25,Ginger,kg,540
+26,Apple (local),kg,270
+27,Banana,dozen,185
+28,Orange / citrus,kg,165
+29,Mango (season),kg,270
+30,Grapes,kg,310
+31,Milk - Milkpak,liter,260
+32,Milk - Olpers,liter,280
+33,Milk - Nurpur,liter,250
+34,Milk - Haleeb,liter,240
+35,Tea - Lipton,pack,490
+36,Tea - Tapal,pack,420
+37,Tea - Jameel,pack,360
+38,Tea - Green Tea (local),box,380
+39,Soap - Lux,piece,55
+40,Soap - Safeguard,piece,120
+41,Soap - Dettol,piece,140
+42,Soap - Lifebuoy,piece,60
+43,Soap - Dove,piece,230
+44,Detergent - Surf Excel,1kg,420
+45,Detergent - Ariel,1kg,650
+46,Detergent - Ghadi,1kg,320
+47,Detergent - Tide,1kg,580
+48,Oil - Dalda,liter,520
+49,Oil - Sufi,liter,500
+50,Oil - Olivia olive 500ml,bottle,1200
+51,Lays 140g,pack,220
+52,Doritos 140g,pack,240
+53,Uncle Chipps 140g,pack,160
+54,Peek Freans 200g,pack,150
+55,Marie 200g,pack,110
+56,Toothpaste - Colgate 100g,tube,260
+57,Toothpaste - Closeup 100g,tube,240
+58,Shampoo - Dove 200ml,bottle,450
+59,Shampoo - Head & Shoulders 200ml,bottle,520
+60,Frozen paratha 4pcs,pack,175
+61,Frozen french fries 1kg,kg,440
+62,Peanut butter 350g,jar,680
+63,Jam 400g,jar,360
+64,Mineral water 1.5L,bottle,85
+65,Bread loaf (white),loaf,85
+66,Bread loaf (brown),loaf,120
+67,Paratha pack 4,pack,175
+68,Baby diapers (pack),pack,980
+69,Cooking gas cylinder (domestic),cylinder,1850
+70,Cereal - Corn Flakes 300g,pack,480
+71,Cereal - Oats 500g,pack,350
+72,Honey 500g,pack,820
+73,Olive Oil 250ml,pack,680
+74,Canola Oil 1L,kg,660
+75,Soya Sauce 500ml,kg,220
+76,Ketchup 570g,pack,750
+77,Tuna 185g,pack,360
+78,Sardines 425g,pack,320
+79,Instant noodles 77g,pack,45
+80,Instant coffee 100g,pack,520
+81,Nescafe 100g,pack,920
+82,Peanut 250g,pack,480
+83,Almonds 250g,pack,650
+84,Cashews 250g,pack,720
+85,Walnuts 250g,pack,880
+86,Raisins 250g,pack,260
+87,Chocolates small,kg,160
+88,Ice cream 500g,pack,420
+89,Butter salted 250g,pack,180
+90,Butter unsalted 250g,pack,190
+91,Processed cheese 200g,pack,360
+92,Cheddar cheese 200g,pack,420
+93,Margarine 500g,pack,290
+94,Sooji 1kg,pack,135
+95,Semolina 1kg,pack,135
+96,Dates local 1kg,pack,360
+97,Gur 1kg,pack,145
+98,Toothpaste - Sensodyne 100g,pack,720
+99,Toothpaste - Signal 100g,pack,210
+100,Shampoo - Sunsilk 200ml,pack,320
+101,Shampoo - Pantene 200ml,pack,420
+102,Dishwash liquid 1L,pack,240
+103,Dishwash bar,pack,90
+104,Floor cleaner 1L,pack,220
+105,Bleach 1L,pack,150
+106,Laundry liquid 1L,pack,380
+107,Fabric softener 1L,pack,320
+108,Misc Product 108,unit,286
+109,Misc Product 109,unit,293
+110,Misc Product 110,unit,300
+111,Misc Product 111,unit,307
+112,Misc Product 112,unit,314
+113,Misc Product 113,unit,321
+114,Misc Product 114,unit,328
+115,Misc Product 115,unit,335
+116,Misc Product 116,unit,342
+117,Misc Product 117,unit,349
+118,Misc Product 118,unit,356
+119,Misc Product 119,unit,363
+120,Misc Product 120,unit,90
+121,Misc Product 121,unit,97
+122,Misc Product 122,unit,104
+123,Misc Product 123,unit,111
+124,Misc Product 124,unit,118
+125,Misc Product 125,unit,125
+126,Misc Product 126,unit,132
+127,Misc Product 127,unit,139
+128,Misc Product 128,unit,146
+129,Misc Product 129,unit,153
+130,Misc Product 130,unit,160
+131,Misc Product 131,unit,167
+132,Misc Product 132,unit,174
+133,Misc Product 133,unit,181
+134,Misc Product 134,unit,188
+135,Misc Product 135,unit,195
+136,Misc Product 136,unit,202
+137,Misc Product 137,unit,209
+138,Misc Product 138,unit,216
+139,Misc Product 139,unit,223
+140,Misc Product 140,unit,230
+141,Misc Product 141,unit,237
+142,Misc Product 142,unit,244
+143,Misc Product 143,unit,251
+144,Misc Product 144,unit,258
+145,Misc Product 145,unit,265
+146,Misc Product 146,unit,272
+147,Misc Product 147,unit,279
+148,Misc Product 148,unit,286
+149,Misc Product 149,unit,293
+150,Misc Product 150,unit,300
+151,Misc Product 151,unit,307
+152,Misc Product 152,unit,314
+153,Misc Product 153,unit,321
+154,Misc Product 154,unit,328
+155,Misc Product 155,unit,335
+156,Misc Product 156,unit,342
+157,Misc Product 157,unit,349
+158,Misc Product 158,unit,356
+159,Misc Product 159,unit,363
+160,Misc Product 160,unit,90
+161,Misc Product 161,unit,97
+162,Misc Product 162,unit,104
+163,Misc Product 163,unit,111
+164,Misc Product 164,unit,118
+165,Misc Product 165,unit,125
+166,Misc Product 166,unit,132
+167,Misc Product 167,unit,139
+168,Misc Product 168,unit,146
+169,Misc Product 169,unit,153
+170,Misc Product 170,unit,160
+171,Misc Product 171,unit,167
+172,Misc Product 172,unit,174
+173,Misc Product 173,unit,181
+174,Misc Product 174,unit,188
+175,Misc Product 175,unit,195
+176,Misc Product 176,unit,202
+177,Misc Product 177,unit,209
+178,Misc Product 178,unit,216
+179,Misc Product 179,unit,223
+180,Misc Product 180,unit,230
+181,Misc Product 181,unit,237
+182,Misc Product 182,unit,244
+183,Misc Product 183,unit,251
+184,Misc Product 184,unit,258
+185,Misc Product 185,unit,265
+186,Misc Product 186,unit,272
+187,Misc Product 187,unit,279
+188,Misc Product 188,unit,286
+189,Misc Product 189,unit,293
+190,Misc Product 190,unit,300
+191,Misc Product 191,unit,307
+192,Misc Product 192,unit,314
+193,Misc Product 193,unit,321
+194,Misc Product 194,unit,328
+195,Misc Product 195,unit,335
+196,Misc Product 196,unit,342
+197,Misc Product 197,unit,349
+198,Misc Product 198,unit,356
+199,Misc Product 199,unit,363
+200,Misc Product 200,unit,90
+201,Misc Product 201,unit,97
+202,Misc Product 202,unit,104
+203,Misc Product 203,unit,111
+204,Misc Product 204,unit,118
+205,Misc Product 205,unit,125
+206,Misc Product 206,unit,132
+207,Misc Product 207,unit,139
+208,Misc Product 208,unit,146
+209,Misc Product 209,unit,153
+210,Misc Product 210,unit,160
+211,Misc Product 211,unit,167
+212,Misc Product 212,unit,174
+213,Misc Product 213,unit,181
+214,Misc Product 214,unit,188
+215,Misc Product 215,unit,195
+216,Misc Product 216,unit,202
+217,Misc Product 217,unit,209
+218,Misc Product 218,unit,216
+219,Misc Product 219,unit,223
+220,Misc Product 220,unit,230
+221,Misc Product 221,unit,237
+222,Misc Product 222,unit,244
+223,Misc Product 223,unit,251
+224,Misc Product 224,unit,258
+225,Misc Product 225,unit,265
+226,Misc Product 226,unit,272
+227,Misc Product 227,unit,279
+228,Misc Product 228,unit,286
+229,Misc Product 229,unit,293
+230,Misc Product 230,unit,300
+231,Misc Product 231,unit,307
+232,Misc Product 232,unit,314
+233,Misc Product 233,unit,321
+234,Misc Product 234,unit,328
+235,Misc Product 235,unit,335
+236,Misc Product 236,unit,342
+237,Misc Product 237,unit,349
+238,Misc Product 238,unit,356
+239,Misc Product 239,unit,363
+240,Misc Product 240,unit,90
+241,Misc Product 241,unit,97
+242,Misc Product 242,unit,104
+243,Misc Product 243,unit,111
+244,Misc Product 244,unit,118
+245,Misc Product 245,unit,125
+246,Misc Product 246,unit,132
+247,Misc Product 247,unit,139
+248,Misc Product 248,unit,146
+249,Misc Product 249,unit,153
+250,Misc Product 250,unit,160
+251,Misc Product 251,unit,167
+252,Misc Product 252,unit,174
+253,Misc Product 253,unit,181
+254,Misc Product 254,unit,188
+255,Misc Product 255,unit,195
+256,Misc Product 256,unit,202
+257,Misc Product 257,unit,209
+258,Misc Product 258,unit,216
+259,Misc Product 259,unit,223
+260,Misc Product 260,unit,230
+261,Misc Product 261,unit,237
+262,Misc Product 262,unit,244
+263,Misc Product 263,unit,251
+264,Misc Product 264,unit,258
+265,Misc Product 265,unit,265
+266,Misc Product 266,unit,272
+267,Misc Product 267,unit,279
+268,Misc Product 268,unit,286
+269,Misc Product 269,unit,293
+270,Misc Product 270,unit,300
+271,Misc Product 271,unit,307
+272,Misc Product 272,unit,314
+273,Misc Product 273,unit,321
+274,Misc Product 274,unit,328
+275,Misc Product 275,unit,335
+276,Misc Product 276,unit,342
+277,Misc Product 277,unit,349
+278,Misc Product 278,unit,356
+279,Misc Product 279,unit,363
+280,Misc Product 280,unit,90
+281,Misc Product 281,unit,97
+282,Misc Product 282,unit,104
+283,Misc Product 283,unit,111
+284,Misc Product 284,unit,118
+285,Misc Product 285,unit,125
+286,Misc Product 286,unit,132
+287,Misc Product 287,unit,139
+288,Misc Product 288,unit,146
+289,Misc Product 289,unit,153
+290,Misc Product 290,unit,160
+291,Misc Product 291,unit,167
+292,Misc Product 292,unit,174
+293,Misc Product 293,unit,181
+294,Misc Product 294,unit,188
+295,Misc Product 295,unit,195
+296,Misc Product 296,unit,202
+297,Misc Product 297,unit,209
+298,Misc Product 298,unit,216
+299,Misc Product 299,unit,223
+300,Misc Product 300,unit,230

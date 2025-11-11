@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "510192723776",
+    "project_id": "grocerai-7dd6a",
+    "storage_bucket": "grocerai-7dd6a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510192723776:android:348c5224f95685a7db3ca5",
+        "android_client_info": {
+          "package_name": "com.example.grocer_ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "510192723776-o42f1sg2un2gramui178q2f8ojhka2rt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.grocer_ai",
+            "certificate_hash": "f3b9bf887b83a29e4f9fd4b3692fecc816a3d613"
+          }
+        },
+        {
+          "client_id": "510192723776-qdnp8rcutd7cqp3i5sr7nt5k539f8uel.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXCNGKkAu8W_KLf4yQxwLWNEEun3QEYLY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "510192723776-qdnp8rcutd7cqp3i5sr7nt5k539f8uel.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "510192723776-e9d150nbrms4n6o1ln21n9k8u1p86rg9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.grocerAi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

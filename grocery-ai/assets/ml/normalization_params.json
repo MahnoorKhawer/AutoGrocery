@@ -1,0 +1,8 @@
+{
+  "min": 10700.0,
+  "max": 89400.0,
+  "scale": 1.2706480447377544e-05,
+  "data_range": 78700.0,
+  "model_type": "dense",
+  "input_shape": "flat"
+}

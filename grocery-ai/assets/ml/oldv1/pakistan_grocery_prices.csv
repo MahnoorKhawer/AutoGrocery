@@ -1,0 +1,181 @@
+item,unit,city,price
+Basmati rice (mid),kg,lahore,240.0
+Basmati rice (mid),kg,karachi,230.0
+Basmati rice (mid),kg,islamabad,245.0
+IRRI rice,kg,lahore,175.0
+IRRI rice,kg,karachi,170.0
+IRRI rice,kg,islamabad,178.0
+Atta (wheat flour),kg,lahore,110.0
+Atta (wheat flour),kg,karachi,105.0
+Atta (wheat flour),kg,islamabad,112.0
+Sugar (refined),kg,lahore,150.0
+Sugar (refined),kg,karachi,145.0
+Sugar (refined),kg,islamabad,148.0
+Cooking oil (veg),liter,lahore,520.0
+Cooking oil (veg),liter,karachi,510.0
+Cooking oil (veg),liter,islamabad,525.0
+Ghee (vanaspati),kg,lahore,720.0
+Ghee (vanaspati),kg,karachi,700.0
+Ghee (vanaspati),kg,islamabad,730.0
+Milk (fresh),liter,lahore,235.0
+Milk (fresh),liter,karachi,220.0
+Milk (fresh),liter,islamabad,230.0
+Yogurt (dahi),kg,lahore,200.0
+Yogurt (dahi),kg,karachi,190.0
+Yogurt (dahi),kg,islamabad,205.0
+Paneer / local cheese,500g,lahore,450.0
+Paneer / local cheese,500g,karachi,440.0
+Paneer / local cheese,500g,islamabad,460.0
+Eggs (large),dozen,lahore,320.0
+Eggs (large),dozen,karachi,310.0
+Eggs (large),dozen,islamabad,325.0
+Chicken whole,kg,lahore,440.0
+Chicken whole,kg,karachi,420.0
+Chicken whole,kg,islamabad,450.0
+Chicken (breast boneless),kg,lahore,1000.0
+Chicken (breast boneless),kg,karachi,980.0
+Chicken (breast boneless),kg,islamabad,1020.0
+Mutton (local),kg,lahore,1350.0
+Mutton (local),kg,karachi,1300.0
+Mutton (local),kg,islamabad,1400.0
+Beef (local),kg,lahore,900.0
+Beef (local),kg,karachi,880.0
+Beef (local),kg,islamabad,920.0
+Onion,kg,lahore,120.0
+Onion,kg,karachi,110.0
+Onion,kg,islamabad,130.0
+Potato,kg,lahore,75.0
+Potato,kg,karachi,70.0
+Potato,kg,islamabad,80.0
+Tomato,kg,lahore,150.0
+Tomato,kg,karachi,140.0
+Tomato,kg,islamabad,155.0
+Carrot,kg,lahore,120.0
+Carrot,kg,karachi,115.0
+Carrot,kg,islamabad,125.0
+Cucumber,kg,lahore,90.0
+Cucumber,kg,karachi,85.0
+Cucumber,kg,islamabad,95.0
+Capsicum (bell pepper),kg,lahore,220.0
+Capsicum (bell pepper),kg,karachi,210.0
+Capsicum (bell pepper),kg,islamabad,230.0
+Spinach / greens,bunch,lahore,45.0
+Spinach / greens,bunch,karachi,40.0
+Spinach / greens,bunch,islamabad,50.0
+Coriander (dhaniya),bunch,lahore,30.0
+Coriander (dhaniya),bunch,karachi,28.0
+Coriander (dhaniya),bunch,islamabad,32.0
+Mint (pudina),bunch,lahore,30.0
+Mint (pudina),bunch,karachi,28.0
+Mint (pudina),bunch,islamabad,32.0
+Garlic,kg,lahore,420.0
+Garlic,kg,karachi,400.0
+Garlic,kg,islamabad,440.0
+Ginger,kg,lahore,520.0
+Ginger,kg,karachi,500.0
+Ginger,kg,islamabad,540.0
+Apple (local),kg,lahore,260.0
+Apple (local),kg,karachi,250.0
+Apple (local),kg,islamabad,270.0
+Banana,dozen,lahore,180.0
+Banana,dozen,karachi,170.0
+Banana,dozen,islamabad,185.0
+Orange / citrus,kg,lahore,160.0
+Orange / citrus,kg,karachi,150.0
+Orange / citrus,kg,islamabad,165.0
+Mango (season),kg,lahore,260.0
+Mango (season),kg,karachi,240.0
+Mango (season),kg,islamabad,270.0
+Grapes,kg,lahore,300.0
+Grapes,kg,karachi,285.0
+Grapes,kg,islamabad,310.0
+Potato chips (local bag 200g),pack,lahore,180.0
+Potato chips (local bag 200g),pack,karachi,170.0
+Potato chips (local bag 200g),pack,islamabad,185.0
+Tea (leaf loose),250g,lahore,220.0
+Tea (leaf loose),250g,karachi,210.0
+Tea (leaf loose),250g,islamabad,230.0
+Tea (Lipton small pack 225g),pack,lahore,480.0
+Tea (Lipton small pack 225g),pack,karachi,460.0
+Tea (Lipton small pack 225g),pack,islamabad,490.0
+Lentils — Masoor,kg,lahore,360.0
+Lentils — Masoor,kg,karachi,350.0
+Lentils — Masoor,kg,islamabad,370.0
+Lentils — Moong,kg,lahore,420.0
+Lentils — Moong,kg,karachi,410.0
+Lentils — Moong,kg,islamabad,430.0
+Chickpeas (chana),kg,lahore,260.0
+Chickpeas (chana),kg,karachi,250.0
+Chickpeas (chana),kg,islamabad,270.0
+Split peas (dhal),kg,lahore,240.0
+Split peas (dhal),kg,karachi,230.0
+Split peas (dhal),kg,islamabad,250.0
+Cooking salt (iodized),kg,lahore,45.0
+Cooking salt (iodized),kg,karachi,43.0
+Cooking salt (iodized),kg,islamabad,47.0
+Baking flour (maida),kg,lahore,110.0
+Baking flour (maida),kg,karachi,108.0
+Baking flour (maida),kg,islamabad,112.0
+Bread (plain loaf),loaf,lahore,80.0
+Bread (plain loaf),loaf,karachi,75.0
+Bread (plain loaf),loaf,islamabad,85.0
+Paratha (frozen / pack 4),pack,lahore,170.0
+Paratha (frozen / pack 4),pack,karachi,160.0
+Paratha (frozen / pack 4),pack,islamabad,175.0
+Biscuits (local 200g),pack,lahore,120.0
+Biscuits (local 200g),pack,karachi,115.0
+Biscuits (local 200g),pack,islamabad,125.0
+Jam (400g),jar,lahore,350.0
+Jam (400g),jar,karachi,340.0
+Jam (400g),jar,islamabad,360.0
+Peanut butter (350g),jar,lahore,650.0
+Peanut butter (350g),jar,karachi,620.0
+Peanut butter (350g),jar,islamabad,680.0
+Milk powder (400g),pack,lahore,900.0
+Milk powder (400g),pack,karachi,880.0
+Milk powder (400g),pack,islamabad,920.0
+Sweets / Khoya (local),kg,lahore,800.0
+Sweets / Khoya (local),kg,karachi,780.0
+Sweets / Khoya (local),kg,islamabad,820.0
+Frozen peas (1 kg),kg,lahore,420.0
+Frozen peas (1 kg),kg,karachi,400.0
+Frozen peas (1 kg),kg,islamabad,440.0
+Frozen french fries (1 kg),kg,lahore,420.0
+Frozen french fries (1 kg),kg,karachi,400.0
+Frozen french fries (1 kg),kg,islamabad,440.0
+Sooji / semolina,kg,lahore,130.0
+Sooji / semolina,kg,karachi,125.0
+Sooji / semolina,kg,islamabad,135.0
+Dates (local),kg,lahore,350.0
+Dates (local),kg,karachi,330.0
+Dates (local),kg,islamabad,360.0
+Gur / jaggery,kg,lahore,140.0
+Gur / jaggery,kg,karachi,135.0
+Gur / jaggery,kg,islamabad,145.0
+Cooking gas cylinder (domestic),cylinder,lahore,1800.0
+Cooking gas cylinder (domestic),cylinder,karachi,1750.0
+Cooking gas cylinder (domestic),cylinder,islamabad,1850.0
+Toothpaste (100g),tube,lahore,160.0
+Toothpaste (100g),tube,karachi,150.0
+Toothpaste (100g),tube,islamabad,165.0
+Soap (bath bar),piece,lahore,45.0
+Soap (bath bar),piece,karachi,42.0
+Soap (bath bar),piece,islamabad,48.0
+Toilet paper (4 rolls),pack,lahore,220.0
+Toilet paper (4 rolls),pack,karachi,210.0
+Toilet paper (4 rolls),pack,islamabad,230.0
+Baby diapers (pack),pack,lahore,950.0
+Baby diapers (pack),pack,karachi,920.0
+Baby diapers (pack),pack,islamabad,980.0
+Mineral water (1.5 L),bottle,lahore,80.0
+Mineral water (1.5 L),bottle,karachi,75.0
+Mineral water (1.5 L),bottle,islamabad,85.0
+Vitamin C supplement (small),bottle,lahore,650.0
+Vitamin C supplement (small),bottle,karachi,630.0
+Vitamin C supplement (small),bottle,islamabad,670.0
+Peanut (local),kg,lahore,480.0
+Peanut (local),kg,karachi,460.0
+Peanut (local),kg,islamabad,490.0
+Salted butter (local),kg,lahore,300.0
+Salted butter (local),kg,karachi,290.0
+Salted butter (local),kg,islamabad,310.0
